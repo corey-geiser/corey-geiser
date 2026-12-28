@@ -1,4 +1,4 @@
-<img src="assets/banner.png" alt="Corey Geiser banner" width="100%">
+<img src="assets/banner 2.png" alt="Corey Geiser banner" width="100%">
 
 # Corey Geiser
 
