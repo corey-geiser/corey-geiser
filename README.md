@@ -1,3 +1,5 @@
+<img src="assets/banner.png" alt="Corey Geiser banner" width="100%">
+
 # Corey Geiser
 
 **Access Control & Security Systems Technician | 18 Years in Crestron/AMX Control Systems | Building Toward Cybersecurity**
@@ -72,22 +74,3 @@ I list a certification as earned only after I pass the exam.
 ## Lab Log
 
 Write-ups and projects go in the repositories pinned on this profile. I add entries as I finish them.
-
-<!--
-Template for new entries. Delete this comment and add rows to a table when you have them:
-| Lab | What I did | Tools | Write-up |
-|---|---|---|---|
-| Name | One sentence | Nmap, Wireshark | [link](https://github.com/corey-geiser/repo-name) |
--->
-
----
-
-## Connect
-
-If you're hiring, or you just want to talk tech, infosec, locks, or robotics, reach out.
-
-- LinkedIn: [linkedin.com/in/coreygeiser](https://www.linkedin.com/in/coreygeiser)
-- Portfolio: [coreygeiser.com](https://coreygeiser.com)
-- Email: coreygeiser.contact@gmail.com
-
-*Lab work on this profile is done in my own home environment, on systems I own or in platforms built for practice.*
