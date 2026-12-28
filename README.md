@@ -1,67 +1,93 @@
-<div align="center">
+# Corey Geiser
 
-<img src="assets/banner.png" alt="Steady in a crisis. Built to prevent the next one. Access Control, Security Systems, Jr. Pentesting. Retro terminal-style banner with a door lever, badge reader, and command prompt." width="100%">
+**Access Control & Security Systems Technician | 18 Years in Crestron/AMX Control Systems | Building Toward Cybersecurity**
 
-# Hi, I'm Corey
+![Location](https://img.shields.io/badge/Coatesville%2C_PA-555?style=flat-square)
+![CompTIA A+](https://img.shields.io/badge/CompTIA_A%2B-coursework_complete-E8831E?style=flat-square)
+![CompTIA Network+](https://img.shields.io/badge/CompTIA_Network%2B-coursework_complete-E8831E?style=flat-square)
+![CompTIA Security+](https://img.shields.io/badge/CompTIA_Security%2B-in_progress-F0BE32?style=flat-square)
+![CISA ICS](https://img.shields.io/badge/CISA_ICS_100W_%26_210W-completed-2E7D32?style=flat-square)
 
-**Steady in a crisis. Built to prevent the next one.**
-
-![CompTIA A+](https://img.shields.io/badge/CompTIA_A%2B-Core_1_Nov_2026-FFB000?style=flat-square&labelColor=0B0A08)
-![CompTIA Network+](https://img.shields.io/badge/CompTIA_Network%2B-coursework_in_progress-FFB000?style=flat-square&labelColor=0B0A08)
-![CompTIA Security+](https://img.shields.io/badge/CompTIA_Security%2B-exam_Jan_2027-FFB000?style=flat-square&labelColor=0B0A08)
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/coreygeiser) | [Portfolio](https://coreygeiser.com) | [Email](mailto:coreygeiser.contact@gmail.com)
 
 ---
 
-## `>_ whoami`
+## About
 
-For 18 years I designed, documented, and remotely troubleshot Crestron/AMX control-system interfaces for commercial, residential, and government clients, cutting support tickets by 28% and deployment time by 50%.
+I spent 18 years designing, documenting, and remotely troubleshooting Crestron and AMX control systems for conference rooms, government network operations centers, and homes. I cut support tickets 28% and deployment time 50%, and I learned how to keep complex systems running when downtime wasn't an option.
 
-I'm now moving into security, starting with **access control and security systems**, and I'm upfront about being new to the field. The long-term goal is **penetration testing, including physical security**: finding the weak points in the systems and buildings people depend on so they come out stronger. I tinker with hardware, pick locks as a hobby, and like finding out how things break, ethically and on purpose.
+Now I'm moving into security. I'm entry-level and upfront about it. I'm completing the IT Support, Networking & Security certificate pathway at Northern Pennsylvania Regional College, and I use this space to document what I build and learn along the way.
 
-## `>_ currently`
+I'm looking for access control, security systems, IT and network support, or low-voltage technician roles in the Philadelphia and Chester County area, with cybersecurity as the long-term path.
 
-- 📚 **CompTIA A+** (coursework complete, Core 1 exam in November), **Network+**, and **Security+** through Northern Pennsylvania Regional College
-- 🧪 **TryHackMe** rooms covering networking, Linux, and introductory security
-- 🏠 A **home lab** for hands-on practice with Wireshark, Nmap, and Active Directory, with a full **Active Directory lab** in progress
-- 🐍 **Python**, **Linux**, and **PowerShell** self-study for automation and security work
-- 🔧 A **hardware bench** with soldering gear, a logic analyzer, and hobby robots
-- 🔓 **Locksport**, because locks are small, well-made security systems
-- ➡️ **Next:** free manufacturer training in door hardware and access control basics
+---
 
-## `>_ where I'm headed`
+## Certifications & Training
 
-| Stage | Focus |
+| Credential | Status |
 |---|---|
-| **Now** | Access control and security systems technician, low-voltage technician, IT support |
-| **Next** | Security technician or junior security role, Security+, Python tools, an Active Directory lab |
-| **Then** | Junior penetration testing or red-team work, with PNPT and OSCP as certification goals |
-| **Goal** | Penetration testing, including physical security and hardware |
+| CompTIA A+ | Coursework complete (Aug 2026). Exams in progress |
+| CompTIA Network+ | Coursework complete (Dec 2026). Exam to follow |
+| CompTIA Security+ | Class in progress, completes Feb 2027. Exam to follow |
+| CISA ICS Cybersecurity Practices (100W) | Completed Oct 2026 |
+| CISA ICS Cybersecurity (210W) series | Completed Oct 2026 |
 
-## `>_ toolbox`
+I list a certification as earned only after I pass the exam.
 
-**Learning and practicing:** Wireshark · Nmap · Active Directory · Linux · Python · PowerShell · TryHackMe · Hyper-V
+---
 
-**From my control-systems career:** Crestron (VTPro, ThemeCreator) · AMX (VisionTools) · HMI and operator interface design · technical documentation · SOPs
+## What I'm Working On
 
-**Hardware:** soldering · logic analyzer · hardware diagnostics · hobby robotics · lockpicking
+- **Linux:** Ubuntu and Kali virtual machines on Hyper-V; command line, permissions, services, and scripting basics
+- **Networking:** TCP/IP, subnetting, DHCP and DNS, VLANs, firewalls and ACLs
+- **Recon and packet analysis:** Nmap and Wireshark in a home lab
+- **Active Directory:** building a lab to learn users, groups, policies, and common misconfigurations
+- **Python and PowerShell:** small automation and security scripts
+- **Hands-on labs:** guided and self-directed practice on training platforms
 
-## `>_ pinned projects`
+---
 
-*Planned. Each one will be a repo with a real write-up.*
+## Skills
 
-- **`thm-writeups`**: TryHackMe room write-ups covering the challenge, tools used, approach, and findings
-- **`ad-lab`**: building and attacking my own Active Directory lab, with notes on every fix
-- **`python-tools`**: small Python tools from self-study, starting with a port scanner and a log parser
-- **`home-lab-notes`**: network diagrams, VM and firewall setup, and documentation for my practice environment
-- **`hardware-bench`**: write-ups of hardware projects, from reading UART on a spare device to servo and microcontroller builds
-- **`physical-security`**: lock, badge, and access-control write-ups on my own hardware
+| Area | Tools and topics |
+|---|---|
+| Networking | OSI and TCP/IP, subnetting, DHCP, DNS, NAT, VLANs, switching and routing, wireless, SNMP and Syslog, structured troubleshooting |
+| Security | Network hardening, firewalls and ACLs, VPNs, IDS/IPS, segmentation, common attacks and mitigations, Nmap, Wireshark |
+| Support | Help desk and desktop support, remote diagnostics, hardware diagnostics, incident escalation |
+| Systems | Windows, macOS, Linux (Ubuntu, Kali), Hyper-V, PowerShell, Python |
+| Control systems | Crestron (VTPro, ThemeCreator), AMX (VisionTools), HMI design, technical documentation and SOPs |
+| Bench and hardware | Soldering, logic analyzer, hobby robotics, lockpicking (hobby) |
 
-## `>_ connect`
+---
 
-- 💼 LinkedIn: [linkedin.com/in/coreygeiser](https://www.linkedin.com/in/coreygeiser)
-- 🌐 Portfolio: [coreygeiser.com](https://coreygeiser.com)
-- 📧 Email: coreygeiser.contact@gmail.com
+## Why Control Systems Experience Matters in Security
 
-If you're hiring, or you just like talking tech, infosec, and locks, say hello.
+- **Operational context.** I have spent years inside the systems that run buildings, rooms, and facilities. I know what happens when they stop working.
+- **Troubleshooting under pressure.** I diagnosed hardware, software, and network issues in live government and enterprise environments.
+- **Documentation discipline.** I maintained 300+ component standards and SOPs where one error could replicate everywhere.
+- **Clear communication.** I translated technical issues for engineers, IT, sales, and executives.
+
+---
+
+## Lab Log
+
+Write-ups and projects go in the repositories pinned on this profile. I add entries as I finish them.
+
+<!--
+Template for new entries. Delete this comment and add rows to a table when you have them:
+| Lab | What I did | Tools | Write-up |
+|---|---|---|---|
+| Name | One sentence | Nmap, Wireshark | [link](https://github.com/corey-geiser/repo-name) |
+-->
+
+---
+
+## Connect
+
+If you're hiring, or you just want to talk tech, infosec, locks, or robotics, reach out.
+
+- LinkedIn: [linkedin.com/in/coreygeiser](https://www.linkedin.com/in/coreygeiser)
+- Portfolio: [coreygeiser.com](https://coreygeiser.com)
+- Email: coreygeiser.contact@gmail.com
+
+*Lab work on this profile is done in my own home environment, on systems I own or in platforms built for practice.*
